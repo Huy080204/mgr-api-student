@@ -1,0 +1,21 @@
+<?xml version="1.1" encoding="UTF-8" standalone="no"?>
+<databaseChangeLog xmlns="http://www.liquibase.org/xml/ns/dbchangelog" xmlns:ext="http://www.liquibase.org/xml/ns/dbchangelog-ext" xmlns:pro="http://www.liquibase.org/xml/ns/pro" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.liquibase.org/xml/ns/dbchangelog-ext http://www.liquibase.org/xml/ns/dbchangelog/dbchangelog-ext.xsd http://www.liquibase.org/xml/ns/pro http://www.liquibase.org/xml/ns/pro/liquibase-pro-latest.xsd http://www.liquibase.org/xml/ns/dbchangelog http://www.liquibase.org/xml/ns/dbchangelog/dbchangelog-latest.xsd">
+    <changeSet author="Huy Pham (generated)" id="1768148188261-1">
+        <dropTable tableName="oauth_access_token"/>
+    </changeSet>
+    <changeSet author="Huy Pham (generated)" id="1768148188261-2">
+        <dropTable tableName="oauth_approvals"/>
+    </changeSet>
+    <changeSet author="Huy Pham (generated)" id="1768148188261-3">
+        <dropTable tableName="oauth_client_details"/>
+    </changeSet>
+    <changeSet author="Huy Pham (generated)" id="1768148188261-4">
+        <dropTable tableName="oauth_client_token"/>
+    </changeSet>
+    <changeSet author="Huy Pham (generated)" id="1768148188261-5">
+        <dropTable tableName="oauth_code"/>
+    </changeSet>
+    <changeSet author="Huy Pham (generated)" id="1768148188261-6">
+        <dropTable tableName="oauth_refresh_token"/>
+    </changeSet>
+</databaseChangeLog>
